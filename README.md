@@ -116,4 +116,4 @@ Occlusion Culling을 적용하고 Windows 빌드에서 **OFF / ON 별도 빌드*
 - **Stealth:** [Pondering the Cosmos](https://opengameart.org/content/pondering-the-cosmos) — Ruskerdax, CC0
 - **Escape:** [Electric Inferno (Code Injection, Track 06)](https://davidkbd.itch.io/code-injection-dark-techno-music-pack) — DavidKBD, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-외부 에셋 및 음악의 재배포 여부는 각각의 라이선스에 따릅니다. 게임의 기능과 시스템을 구현한 C# 코드의 작성 범위와 외부 그래픽·사운드 제작물을 혼동하지 않도록 구분했습니다.
+외부 에셋 및 음악의 재배포 여부는 각각의 라이선스에 따릅니다.
